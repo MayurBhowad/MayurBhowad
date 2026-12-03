@@ -39,7 +39,7 @@ scalability and correctness** matter.
 
 ---
 
-## 🏗️ Engineering Focus
+## 🏗️ Engineering Focus,
 
 <table>
 <tr>
